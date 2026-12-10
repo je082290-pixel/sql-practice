@@ -1,2 +1,2 @@
-# SQL---PRACTICE.
+# sql-practice
  IN MY WAY TO LEARN NEARSHORE. FIRST STEP : SQL.
